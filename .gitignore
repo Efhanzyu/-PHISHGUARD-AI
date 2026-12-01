@@ -35,3 +35,8 @@ models/*.pkl
 Thumbs.db
 .vscode/
 .idea/
+
+# Academic Reports (keep locally, exclude from GitHub)
+LAPORAN_PROYEK_LENGKAP.md
+*LAPORAN*.md
+*.docx
